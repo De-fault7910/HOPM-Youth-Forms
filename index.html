@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>House of Peace Ministry | Youth Membership</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <div class="header-content">
+      <div class="logo-container">
+        <img src="images/HOPM.jfif" alt="House of Peace Ministry Logo" class="logo">
+      </div>
+
+      <div class="church-info">
+        <h1>House of Peace Ministry</h1>
+        <p>Youth Membership Registration</p>
+      </div>
+
+      <div class="additional-logo">
+        <img src="images/YOUTH.jpeg" alt="Youth Ministry Logo" class="logo">
+      </div>
+    </div>
+  </header>
+
+  <div class="form-container">
+    <!-- START OF FORM - NO DUPLICATES -->
+  <form id="membershipForm" 
+      action="https://script.google.com/macros/s/AKfycbwG0OaiYleuSMXuYsl_vilCI82FkCSYowkGXaz_Bs4f6XSrAeli9iIgtvgawO96zZ_g/exec" 
+      method="POST">
+    
+
+
+      
+      <!-- Hidden fields for photo (base64 method) -->
+      <input type="hidden" name="photo_base64" id="photo_base64">
+      <input type="hidden" name="photo_name" id="photo_name">
+      <input type="hidden" name="photo_type" id="photo_type">
+      
+      <!-- Name fields -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="surname">Surname *</label>
+          <input type="text" name="surname" id="surname" placeholder="surname" class="name-input" required />
+        </div>
+        <div class="form-group">
+          <label for="firstName">First Name *</label>
+          <input type="text" name="firstName" id="firstName" placeholder="firstname" class="name-input" required />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="middleName">Middle Name</label>
+        <input type="text" name="middleName" id="middleName" placeholder="other name(s)" class="name-input" />
+      </div>
+
+      <!-- Birth details -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="dob">Date of Birth *</label>
+          <input type="date" name="dob" id="dob" required />
+        </div>
+        <div class="form-group">
+          <label for="pob">Place of Birth</label>
+          <input type="text" name="pob" id="pob" />
+        </div>
+      </div>
+
+      <!-- Residence -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="residence">Place of Residence</label>
+          <input type="text" name="residence" id="residence" />
+        </div>
+        <div class="form-group">
+          <label for="address">Residential Address *</label>
+          <input type="text" name="address" id="address" required />
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="phone">Phone Number (Primary) *</label>
+          <input type="tel" name="phone" id="phone" placeholder="+233 xxx xxx xxx" required />
+        </div>
+        <div class="form-group">
+          <label for="whatsapp">WhatsApp Number</label>
+          <input type="tel" name="whatsapp" id="whatsapp" placeholder="+233 xxx xxx xxx" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" name="email" id="email" placeholder="example@mail.com" />
+      </div>
+
+      <!-- Parents / Kin -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="parentsName">Name of Parent(s) / Guardian(s)</label>
+          <input type="text" name="parentsName" id="parentsName" placeholder="Mark Afranie" class="name-input" />
+        </div>
+        <div class="form-group">
+          <label for="nextOfKin">Next of Kin</label>
+          <input type="text" name="nextOfKin" id="nextOfKin" placeholder="Mark Afranie" class="name-input" />
+        </div>
+      </div>
+
+      <!-- Marital & Emergency -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="maritalStatus">Marital Status *</label>
+          <select name="maritalStatus" id="maritalStatus" required>
+            <option value="">Select Status</option>
+            <option>Single</option>
+            <option>Married</option>
+            <option>Engaged</option>
+            <option>Divorced</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="emergencyContact">Emergency Contact *</label>
+          <input type="text" name="emergencyContact" id="emergencyContact" placeholder="+233 xxx xxx xxx" required />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="joiningDate">Date of Joining</label>
+        <input type="date" name="joiningDate" id="joiningDate" />
+      </div>
+
+      <!-- Photo + Signature Section -->
+      <div class="photo-signature-section">
+        <div class="photo-container">
+          <input type="file" id="photoUpload" accept="image/*" style="display:none;">
+          <div id="photoPreview" class="photo-preview">Click or drop image here</div>
+        </div>
+        <div class="signature-container">
+          Youth President Signature
+        </div>
+      </div>
+
+      <!-- Declaration -->
+      <div class="declaration">
+        <strong>Declaration</strong><br><br>
+        I <span class="declaration-name" id="declarationName"></span>
+        do solemnly affirm that I will be faithful and bear true allegiance to <strong>HOUSE OF PEACE YOUTH MINISTRY</strong> and that I will carry out the duties as a member loyally, honestly and with impartiality.<br><br>
+        <strong>So help me God.</strong>
+        <input type="hidden" name="declarationName" id="declarationHidden">
+      </div>
+
+      <!-- SUBMIT BUTTON -->
+      <div class="submit-section">
+        <button type="submit">Submit Membership Form</button>
+      </div>
+    </form>
+    <!-- END OF FORM - NO DUPLICATES -->
+  </div>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-info">
+        <p>House of Peace Youth Ministry</p>
+        <p>Contact: +233 535 648 001 | Email: info@hopministry.com</p>
+        <p>Join us every Sunday at 9:00 AM for worship service</p>
+      </div>
+
+      <div class="social-media">
+        <a href="https://www.facebook.com/share/1GwjeQU3sE/" class="social-icon facebook" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://hopministry.com/" class="social-icon instagram" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.tiktok.com/@hop_youthministry" class="social-icon tiktok" aria-label="TikTok">
+          <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="https://hopministry.com/" class="social-icon whatsapp" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </div>
+
+      <div class="copyright">
+        © 2025 House of Peace Ministry • Be Aflame-For Christ
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
